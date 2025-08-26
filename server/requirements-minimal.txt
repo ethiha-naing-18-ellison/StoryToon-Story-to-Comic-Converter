@@ -1,0 +1,11 @@
+# Minimal requirements for StoryToon FastAPI backend
+fastapi
+uvicorn[standard]
+torch
+diffusers
+Pillow
+python-multipart
+
+# Optional performance improvements (comment out if issues)
+# xformers
+# accelerate
